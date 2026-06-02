@@ -1,0 +1,33 @@
+# ===== Keil MDK / ARM 编译产物（不入库）=====
+**/Objects/
+**/Listings/
+**/DebugConfig/
+**/RTE/_*/
+*.o
+*.axf
+*.elf
+*.hex
+*.bin
+*.crf
+*.d
+*.dep
+*.lst
+*.map
+*.htm
+*.lnp
+*.iex
+*.sct
+*.tra
+*.__i
+*.bak
+*.scvd
+*.dbgconf
+*.uvguix.*
+*.uvgui.*
+JLinkLog.txt
+JLinkSettings.ini
+
+# ===== 杂项 =====
+.DS_Store
+Thumbs.db
+*.log
